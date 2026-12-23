@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "toxic-visual",
+  "version": "1.0.0",
+  "name": "Toxic Visual",
+  "description": "Toxic Visual Mod",
+  "authors": [
+    "Developer"
+  ],
+  "contact": {
+    "sources": "https://github.com"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "com.toxicvisual.ToxicVisualClient"
+    ]
+  },
+  "mixins": [
+    "toxic-visual.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "fabric-api": "*"
+  }
+}
